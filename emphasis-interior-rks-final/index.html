@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emphasis Interior — A Studio by Rahul Kumar Sinha | Patna, Bihar</title>
+  <meta name="description" content="Emphasis Interior, founded by Rahul Kumar Sinha in Patna, Bihar. Bespoke residential interiors, modular kitchens, bedroom suites, and commercial workspaces crafted with calm proportion and lasting materials." />
+  <meta property="og:title" content="Emphasis Interior — Rahul Kumar Sinha | Patna" />
+  <meta property="og:description" content="Spaces that inspire. Designs that last. A personal architectural interior studio in Patna, Bihar." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Rail -->
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+  <!-- Opening Curtain Sequence (<2.4s, skippable, replayable) -->
+  <div class="intro" id="intro" role="dialog" aria-label="Emphasis Interior studio introduction">
+    <img src="images/living-hero.jpg" alt="" class="intro-bg" />
+    <div class="intro-shade"></div>
+    <div class="intro-inner">
+      <svg class="intro-mark" width="84" height="84" viewBox="0 0 84 84" fill="none" aria-hidden="true">
+        <rect x="8" y="8" width="68" height="68" stroke="#C8A96E" stroke-width="1" class="draw-rect" />
+        <path d="M28 28H56M28 42H48M28 56H56M28 28V56" stroke="#F4EFE6" stroke-width="1.2" class="draw-e" />
+      </svg>
+      <div class="intro-line"></div>
+      <p class="intro-title">EMPHASIS INTERIOR</p>
+      <p class="intro-sub">A Studio by Rahul Kumar Sinha • Patna</p>
+    </div>
+    <button type="button" class="intro-skip" id="skipIntro">Skip Intro</button>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <a href="#top" class="brand">
+      <span class="brand-monogram">E</span>
+      <span class="brand-stack">
+        <span class="brand-name">EMPHASIS INTERIOR</span>
+        <span class="brand-owner">by Rahul Kumar Sinha</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#story">Founder</a>
+      <a href="#chapters">Story</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#lookbook">Lookbook</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn-outline btn-sm magnetic" data-open-consult>Book Consultation</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span>Menu</span>
+        <span class="menu-bars"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Animated Menu -->
+  <div class="fs-menu" id="fsMenu" aria-hidden="true">
+    <div class="fs-menu-top">
+      <span class="brand-name">EMPHASIS INTERIOR</span>
+      <button type="button" class="menu-close" id="menuClose" aria-label="Close menu">Close ✕</button>
+    </div>
+    <div class="fs-menu-grid">
+      <nav class="fs-nav">
+        <a href="#story" data-menu-link><span>01</span> The Founder’s Letter</a>
+        <a href="#chapters" data-menu-link><span>02</span> How a Space Begins</a>
+        <a href="#materials" data-menu-link><span>03</span> Material Library</a>
+        <a href="#services" data-menu-link><span>04</span> Disciplines</a>
+        <a href="#projects" data-menu-link><span>05</span> Selected Works</a>
+        <a href="#lookbook" data-menu-link><span>06</span> Lookbook</a>
+        <a href="#contact" data-menu-link><span>07</span> Contact Studio</a>
+      </nav>
+      <div class="fs-menu-aside">
+        <img src="images/studio-atelier.jpg" alt="Emphasis Interior material library" />
+        <p class="eyebrow">Founder &amp; Principal Designer</p>
+        <h3>Rahul Kumar Sinha</h3>
+        <p class="muted">Patna, Bihar — Residential &amp; Commercial Interior Architecture</p>
+        <button type="button" class="btn-gold magnetic" data-open-consult>Start a Conversation</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-media" id="heroMedia">
+        <img src="images/living-hero.jpg" alt="Dark charcoal and warm ivory living room designed by Emphasis Interior" />
+        <div class="hero-glow"></div>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-meta">
+          <p class="eyebrow">Founded by Rahul Kumar Sinha • Patna, Bihar</p>
+          <button type="button" class="link-quiet" id="replayIntro">Replay Intro ↻</button>
+        </div>
+
+        <h1 class="hero-title" id="heroTitle">
+          <span class="word-wrap"><span class="word">SPACES</span></span>
+          <span class="word-wrap"><span class="word">THAT</span></span>
+          <span class="word-wrap"><span class="word">INSPIRE.</span></span>
+          <br class="hero-br" />
+          <span class="word-wrap"><span class="word italic-gold">DESIGNS</span></span>
+          <span class="word-wrap"><span class="word">THAT</span></span>
+          <span class="word-wrap"><span class="word">LAST.</span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-lead">
+            Every home carries a quiet rhythm before a single wall is painted. I created Emphasis Interior
+            to listen closely to that rhythm—turning light, stone, and timber into sanctuaries built to age gracefully.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn-gold magnetic" data-open-consult>
+              <span class="btn-slide"><span>Book a Consultation</span><span>Book a Consultation</span></span>
+            </button>
+            <a href="#story" class="btn-outline magnetic">
+              <span class="btn-slide"><span>Read My Story</span><span>Read My Story</span></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="scroll-cue">
+          <span class="scroll-line"></span>
+          <span>Scroll the Story</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH. 01: FOUNDER'S LETTER (WARM IVORY PAPER CHAPTER) -->
+    <section class="section section-ivory" id="story">
+      <div class="container">
+        <div class="chapter-bar">
+          <span>CH. 01</span>
+          <span class="hairline-dark reveal-line"></span>
+          <span>The Founder’s Letter</span>
+        </div>
+
+        <div class="founder-grid">
+          <div class="founder-copy">
+            <p class="eyebrow-dark">A Personal Note from the Desk of</p>
+            <h2 class="display-dark reveal-up">
+              “Good design does not shout when you enter a room. It lets you <em>exhale</em>.”
+            </h2>
+            <p class="body-dark reveal-up">
+              When I founded <strong>Emphasis Interior</strong> in Patna, I noticed a pattern: homes were often
+              decorated in haste—crowded with glossy finishes and passing trends that felt tired within two monsoons.
+            </p>
+            <p class="body-dark reveal-up">
+              My approach is slower, quieter, and deeply personal. I walk every site myself, study where the
+              afternoon sun falls, talk with families about how they truly live, and select honest materials—honed
+              stone, fluted walnut, breathable limewash—that look richer ten years from now than on handover day.
+            </p>
+
+            <!-- Handwritten-style SVG signature -->
+            <div class="signature-block reveal-up">
+              <svg width="240" height="58" viewBox="0 0 240 58" fill="none" aria-label="Rahul Kumar Sinha signature">
+                <path d="M12 46C18 22 26 8 34 8C42 8 38 24 22 28C32 30 38 42 46 44C52 46 58 28 64 26C70 24 68 42 76 42C82 42 90 14 96 14C92 30 92 44 102 42C108 40 112 28 118 28C124 28 122 42 132 40C140 38 148 24 156 26C164 28 162 42 174 38C186 34 198 20 210 22C218 24 212 38 228 34" stroke="#8E774D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <p class="sig-name">Rahul Kumar Sinha</p>
+              <p class="sig-role">Founder &amp; Principal Interior Designer • Patna, Bihar</p>
+            </div>
+          </div>
+
+          <div class="founder-media">
+            <figure class="photo-frame parallax-frame">
+              <img src="images/studio-atelier.jpg" alt="Emphasis Interior material library curated by Rahul Kumar Sinha" />
+              <figcaption>The Material Table — stone slabs, fluted timber veneers &amp; architectural plans.</figcaption>
+            </figure>
+            <div class="founder-card">
+              <p class="eyebrow-dark">Direct Involvement</p>
+              <p>Every concept, material board, and critical site detail is reviewed personally by Rahul Kumar Sinha.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH. 02: PINNED 4-CHAPTER STORY OF INTERIOR DESIGN -->
+    <section class="story-pinned" id="chapters">
+      <div class="story-pinned-inner container">
+        <div class="story-left">
+          <div class="chapter-bar">
+            <span>CH. 02</span>
+            <span class="hairline reveal-line"></span>
+            <span>The Story of Interior Design</span>
+          </div>
+          <h2 class="display-light">How a Raw Room<br />Becomes a <em>Home</em></h2>
+          <div class="story-progress"><div class="story-progress-bar" id="storyProgressBar"></div></div>
+
+          <div class="story-steps" id="storySteps">
+            <button type="button" class="story-step is-active" data-step="0">
+              <span class="step-num">01</span>
+              <span class="step-text">
+                <strong>Listening to the Light</strong>
+                <small>Site walk, family rhythm &amp; daylight study</small>
+              </span>
+            </button>
+            <button type="button" class="story-step" data-step="1">
+              <span class="step-num">02</span>
+              <span class="step-text">
+                <strong>Drawing the Silence</strong>
+                <small>Zoning, circulation &amp; calm proportions</small>
+              </span>
+            </button>
+            <button type="button" class="story-step" data-step="2">
+              <span class="step-num">03</span>
+              <span class="step-text">
+                <strong>Touching the Earth</strong>
+                <small>Stone, timber &amp; climate-ready finishes</small>
+              </span>
+            </button>
+            <button type="button" class="story-step" data-step="3">
+              <span class="step-num">04</span>
+              <span class="step-text">
+                <strong>Craft to the Millimetre</strong>
+                <small>Disciplined execution, shadow gaps &amp; handover</small>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="story-right">
+          <div class="story-stage">
+            <img src="images/living-hero.jpg" alt="Listening to natural light in a living room" class="stage-img is-active" data-stage="0" />
+            <img src="images/dining-arch.jpg" alt="Drawing calm architectural dining proportions" class="stage-img" data-stage="1" />
+            <img src="images/kitchen-detail.jpg" alt="Tactile quartz and charcoal modular kitchen finishes" class="stage-img" data-stage="2" />
+            <img src="images/bedroom-suite.jpg" alt="Crafted bedroom suite lighting and fluted oak joinery" class="stage-img" data-stage="3" />
+            <div class="stage-scrim"></div>
+            <div class="stage-caption" id="stageCaption">
+              <p class="eyebrow">Stage 01 • Discovery</p>
+              <h3>Listening to the Light</h3>
+              <p>Before sketching a line, Rahul walks your space in Patna—noting morning glare, cross-ventilation, and the quiet corners where your family naturally gathers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH. 03: TACTILE MATERIAL LIBRARY -->
+    <section class="section section-ivory" id="materials">
+      <div class="container">
+        <div class="chapter-bar">
+          <span>CH. 03</span>
+          <span class="hairline-dark reveal-line"></span>
+          <span>Material Library</span>
+        </div>
+        <div class="split-head">
+          <h2 class="display-dark reveal-up">Surfaces Chosen for<br />Bihar’s Climate &amp; Touch</h2>
+          <p class="body-dark">Every veneer, stone, and mineral coat is approved physically under warm evening light—never from a screen alone.</p>
+        </div>
+
+        <div class="materials-grid">
+          <article class="mat-card reveal-up">
+            <div class="mat-swatch swatch-walnut"></div>
+            <p class="mat-code">MAT — 01</p>
+            <h3>Fluted Walnut &amp; Oak</h3>
+            <p class="mat-finish">Open-pore matte PU</p>
+            <p class="mat-note">Vertical warmth for feature walls, wardrobes, and concealed flush doors.</p>
+          </article>
+          <article class="mat-card reveal-up">
+            <div class="mat-swatch swatch-stone"></div>
+            <p class="mat-code">MAT — 02</p>
+            <h3>Honed Travertine &amp; Quartz</h3>
+            <p class="mat-finish">Low-sheen mineral seal</p>
+            <p class="mat-note">Monolith kitchen islands and cool-underfoot living room floors.</p>
+          </article>
+          <article class="mat-card reveal-up">
+            <div class="mat-swatch swatch-brass"></div>
+            <p class="mat-code">MAT — 03</p>
+            <h3>Champagne Brushed Brass</h3>
+            <p class="mat-finish">Satin hairline anodised</p>
+            <p class="mat-note">Understated inlays, custom pulls, and warm linear pendants.</p>
+          </article>
+          <article class="mat-card reveal-up">
+            <div class="mat-swatch swatch-plaster"></div>
+            <p class="mat-code">MAT — 04</p>
+            <h3>Textured Limewash Plaster</h3>
+            <p class="mat-finish">Breathable mineral coat</p>
+            <p class="mat-note">Soft, glare-free walls that shift gently from dawn to dusk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH. 04: INTERACTIVE SERVICES -->
+    <section class="services-band" id="services">
+      <div class="services-bg" id="servicesBg">
+        <img src="images/living-hero.jpg" alt="" class="srv-bg-img is-active" data-srv-bg="0" />
+        <img src="images/kitchen-detail.jpg" alt="" class="srv-bg-img" data-srv-bg="1" />
+        <img src="images/bedroom-suite.jpg" alt="" class="srv-bg-img" data-srv-bg="2" />
+        <img src="images/office-commercial.jpg" alt="" class="srv-bg-img" data-srv-bg="3" />
+      </div>
+      <div class="services-scrim"></div>
+
+      <div class="container services-inner">
+        <div class="chapter-bar">
+          <span>CH. 04</span>
+          <span class="hairline reveal-line"></span>
+          <span>Disciplines &amp; Services</span>
+        </div>
+        <h2 class="display-light">Crafted Across Four<br />Core Disciplines</h2>
+
+        <div class="srv-list">
+          <div class="srv-row is-active" data-srv="0" tabindex="0">
+            <div class="srv-row-head">
+              <span class="srv-num">01</span>
+              <h3>Residential Interiors</h3>
+              <span class="srv-arrow">↗</span>
+            </div>
+            <div class="srv-row-body">
+              <p>Complete interior architecture for apartments, duplexes, and independent villas across Patna—balancing light, custom joinery, and quiet comfort.</p>
+              <div class="tags"><span>Space Planning</span><span>Custom Millwork</span><span>Lighting Layers</span><span>Site Supervision</span></div>
+            </div>
+          </div>
+
+          <div class="srv-row" data-srv="1" tabindex="0">
+            <div class="srv-row-head">
+              <span class="srv-num">02</span>
+              <h3>Modular Kitchens</h3>
+              <span class="srv-arrow">↗</span>
+            </div>
+            <div class="srv-row-body">
+              <p>Ergonomic, clutter-free kitchens engineered for Indian cooking with moisture-resistant carcasses, quartz monolith islands, and concealed pantries.</p>
+              <div class="tags"><span>Work-Triangle Layout</span><span>Quartz &amp; Stone</span><span>Soft-Close Hardware</span><span>Task Lighting</span></div>
+            </div>
+          </div>
+
+          <div class="srv-row" data-srv="2" tabindex="0">
+            <div class="srv-row-head">
+              <span class="srv-num">03</span>
+              <h3>Bedroom Suites</h3>
+              <span class="srv-arrow">↗</span>
+            </div>
+            <div class="srv-row-body">
+              <p>Restorative private sanctuaries layered with fluted oak headboards, walk-in wardrobes, breathable limewash walls, and warm dimming sconces.</p>
+              <div class="tags"><span>Wardrobe Detailing</span><span>Headboard Walls</span><span>Acoustic Drapery</span><span>Soft Furnishings</span></div>
+            </div>
+          </div>
+
+          <div class="srv-row" data-srv="3" tabindex="0">
+            <div class="srv-row-head">
+              <span class="srv-num">04</span>
+              <h3>Commercial &amp; Office</h3>
+              <span class="srv-arrow">↗</span>
+            </div>
+            <div class="srv-row-body">
+              <p>Composed executive offices, studios, clinics, and lounges designed to project understated authority, focus, and acoustic calm.</p>
+              <div class="tags"><span>Workplace Flow</span><span>Reception Joinery</span><span>Acoustic Slats</span><span>Turnkey Delivery</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH. 05: HORIZONTAL SCROLL + FILTERABLE PORTFOLIO -->
+    <section class="section section-dark" id="projects">
+      <div class="container">
+        <div class="chapter-bar">
+          <span>CH. 05</span>
+          <span class="hairline reveal-line"></span>
+          <span>Selected Works</span>
+        </div>
+        <div class="split-head">
+          <h2 class="display-light">Portfolio Archive</h2>
+          <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="All">All</button>
+            <button type="button" class="filter-btn" data-filter="Residential">Residential</button>
+            <button type="button" class="filter-btn" data-filter="Modular Kitchen">Modular Kitchen</button>
+            <button type="button" class="filter-btn" data-filter="Bedroom">Bedroom</button>
+            <button type="button" class="filter-btn" data-filter="Office">Office</button>
+            <button type="button" class="filter-btn" data-filter="Commercial">Commercial</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <!-- CH. 06: OPPOSING-COLUMN PARALLAX LOOKBOOK -->
+    <section class="section section-ivory" id="lookbook">
+      <div class="container">
+        <div class="chapter-bar">
+          <span>CH. 06</span>
+          <span class="hairline-dark reveal-line"></span>
+          <span>Visual Lookbook</span>
+        </div>
+        <h2 class="display-dark reveal-up" style="margin-bottom: 3rem;">Moments in Light, Shadow &amp; Stone</h2>
+
+        <div class="lookbook-cols">
+          <div class="lookbook-col" id="lookbookLeft">
+            <figure class="lb-card" data-cursor="VIEW" data-lightbox="images/living-hero.jpg" data-caption="Quiet Timber Residence — Living Volume, Boring Road">
+              <img src="images/living-hero.jpg" alt="Modern living room with travertine and walnut" loading="lazy" />
+              <figcaption><span>01</span> Living Volume • Boring Road</figcaption>
+            </figure>
+            <figure class="lb-card" data-cursor="VIEW" data-lightbox="images/bedroom-suite.jpg" data-caption="Warm Ivory Suite — Master Bedroom, Bailey Road">
+              <img src="images/bedroom-suite.jpg" alt="Master bedroom suite with fluted oak headboard" loading="lazy" />
+              <figcaption><span>03</span> Private Sanctuary • Bailey Road</figcaption>
+            </figure>
+            <figure class="lb-card" data-cursor="VIEW" data-lightbox="images/dining-arch.jpg" data-caption="Travertine Dining Salon — Patliputra Colony">
+              <img src="images/dining-arch.jpg" alt="Minimalist travertine dining room with brass chandelier" loading="lazy" />
+              <figcaption><span>05</span> Dining Salon • Patliputra Colony</figcaption>
+            </figure>
+          </div>
+
+          <div class="lookbook-col lb-col-offset" id="lookbookRight">
+            <figure class="lb-card" data-cursor="VIEW" data-lightbox="images/kitchen-detail.jpg" data-caption="Monolith Stone Kitchen — Kankarbagh">
+              <img src="images/kitchen-detail.jpg" alt="Matte charcoal modular kitchen with quartz island" loading="lazy" />
+              <figcaption><span>02</span> Modular Kitchen • Kankarbagh</figcaption>
+            </figure>
+            <figure class="lb-card" data-cursor="VIEW" data-lightbox="images/office-commercial.jpg" data-caption="Atelier Executive Studio — Fraser Road">
+              <img src="images/office-commercial.jpg" alt="Dark charcoal executive office with acoustic timber slats" loading="lazy" />
+              <figcaption><span>04</span> Executive Atelier • Fraser Road</figcaption>
+            </figure>
+            <figure class="lb-card" data-cursor="VIEW" data-lightbox="images/studio-atelier.jpg" data-caption="Material Library — Emphasis Interior Studio">
+              <img src="images/studio-atelier.jpg" alt="Interior design material sample table" loading="lazy" />
+              <figcaption><span>06</span> Material Library • Rahul Kumar Sinha</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CH. 07: CONTACT & PRIVATE CONSULTATION CTA -->
+    <section class="section section-dark cta-band" id="contact">
+      <div class="container cta-inner">
+        <div class="chapter-bar">
+          <span>CH. 07</span>
+          <span class="hairline reveal-line"></span>
+          <span>Begin Your Space</span>
+        </div>
+        <h2 class="display-light reveal-up">
+          Let us shape a space that<br />feels <em>quietly yours</em>.
+        </h2>
+        <p class="cta-sub">
+          Speak directly with <strong>Rahul Kumar Sinha</strong> and the Emphasis Interior team in Patna
+          about your home, modular kitchen, bedroom suite, or commercial workspace.
+        </p>
+        <div class="cta-buttons">
+          <button type="button" class="btn-gold magnetic" data-open-consult>Book a Consultation</button>
+          <a href="https://wa.me/910000000000?text=Hello%20Rahul%2C%20I%20would%20like%20to%20discuss%20an%20interior%20project%20with%20Emphasis%20Interior." target="_blank" rel="noopener noreferrer" class="btn-outline magnetic">WhatsApp Studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="eyebrow">Interior Design Studio • Patna, Bihar</p>
+        <h3 class="footer-brand">EMPHASIS INTERIOR</h3>
+        <p class="muted">Founded by <strong>Rahul Kumar Sinha</strong> — Founder &amp; Principal Interior Designer. Spaces shaped with light, stone, timber, and quiet longevity.</p>
+      </div>
+      <div>
+        <p class="eyebrow">Explore</p>
+        <a href="#story">Founder’s Letter</a>
+        <a href="#chapters">Design Story</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#lookbook">Lookbook</a>
+      </div>
+      <div>
+        <p class="eyebrow">Studio Contact</p>
+        <p class="muted">[Studio Address — Patna, Bihar]</p>
+        <p class="muted">Phone / WhatsApp: [NUMBER]</p>
+        <p class="muted">Email: [EMAIL]</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="yearNow"></span> Emphasis Interior • Rahul Kumar Sinha</span>
+      <span>Prototype — Replace placeholder phone/email/address before launch</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/910000000000?text=Hello%20Emphasis%20Interior%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20in%20Patna." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat on WhatsApp">
+    <span class="wa-dot"></span> WhatsApp
+  </a>
+
+  <!-- Project Dossier Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="dossierBackdrop" aria-hidden="true">
+    <aside class="dossier-drawer" role="dialog" aria-modal="true" aria-label="Project dossier">
+      <button type="button" class="drawer-close" id="dossierClose" aria-label="Close dossier">Close ✕</button>
+      <div id="dossierContent"></div>
+    </aside>
+  </div>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCap"></p>
+  </div>
+
+  <!-- 5-Step Consultation Modal -->
+  <div class="modal-backdrop" id="consultBackdrop" aria-hidden="true">
+    <div class="consult-modal" role="dialog" aria-modal="true" aria-label="Book a consultation">
+      <button type="button" class="drawer-close" id="consultClose" aria-label="Close consultation modal">Close ✕</button>
+      <p class="eyebrow">Private Consultation • Rahul Kumar Sinha</p>
+      <h2 class="modal-title">Tell us about your space</h2>
+      <div class="modal-progress"><div class="modal-progress-bar" id="consultProgress"></div></div>
+      <form id="consultForm" novalidate></form>
+    </div>
+  </div>
+
+  <!-- Zero-build CDN animation libraries (with graceful static fallback if offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.16/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
